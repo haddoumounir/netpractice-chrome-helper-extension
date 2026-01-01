@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "NetPractice Helper",
+  "version": "1.0.0",
+  "description": "Clear editable values in NetPractice levels",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "NetPractice Helper"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost/*", "http://127.0.0.1/*", "file://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": ["http://localhost/*", "http://127.0.0.1/*", "file://*/*"]
+}
